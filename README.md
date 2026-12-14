@@ -1,5 +1,6 @@
-# Enterprise SaaS Customer Churn & Next-Best-Action (Causal ML) Engine
+# NudgeLogic
 
+A Enterprise SaaS Customer Churn & Next-Best-Action (Causal ML) Engine.
 An end-to-end causal machine learning and decision optimization engine that shifts SaaS customer retention from **predictive churn risk scoring** $P(Y=1 \mid X)$ to **heterogeneous treatment effect (ITE / Uplift) optimization** $\tau(X) = E[Y_0 - Y_1 \mid X]$ and budget-constrained **Next-Best-Action (NBA)** allocation.
 
 By estimating individual-level causal lift rather than raw churn probability, the engine avoids wasting budget on lost causes, prevents counterproductive outreach to "Do Not Disturb" accounts, and delivers **7,150% ROI at $2,500** compared to **185% ROI** for standard churn-risk targeting (a **38x advantage**).
